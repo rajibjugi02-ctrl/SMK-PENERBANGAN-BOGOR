@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspirasi - SMK Penerbangan</title>
+    <link rel="stylesheet" href="aspirasi.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-gradient">
+
+    <div id="popup-success" class="popup-overlay">
+        <div class="popup-content">
+            <div class="check-icon">✓</div>
+            <h2>BERHASIL!</h2>
+            <p>Aspirasi Anda telah terkirim.</p>
+        </div>
+    </div>
+
+    <div class="container-aspirasi">
+        <a href="smk.html" class="btn-kembali">
+            <span>←</span> Kembali
+        </a>
+
+        <div class="header-label">
+            <span>ASPIRASI</span>
+        </div>
+
+        <div class="form-container">
+            <div class="input-row">
+                <div class="label-wrapper">
+                    <label>FOR</label>
+                    <span class="colon">:</span>
+                </div>
+                <select id="input-for">
+                    <option value="" disabled selected>untuk siapa aspirasi ini?</option>
+                    <option value="OSIS">OSIS</option>
+                    <option value="MPK">MPK</option>
+                    <option value="PKS">PKS</option>
+                </select>
+            </div>
+
+            <div class="input-row message-row">
+                <div class="label-wrapper">
+                    <label>MESSAGE</label>
+                    <span class="colon">:</span>
+                </div>
+                <textarea id="input-message" placeholder="masukkan pesan aspirasi mu!"></textarea>
+            </div>
+        </div>
+
+        <button id="send-btn" class="send-btn">SEND</button>
+    </div>
+
+    <script src="aspirasi.js"></script>
+</body>
+
+</html>

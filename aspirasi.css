@@ -1,0 +1,391 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.bg-gradient {
+    background: linear-gradient(180deg, #EAF6FF 0%, #4A90E2 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Container Utama Form */
+.form-container {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    padding: 50px;
+    /* Jarak dalam box */
+    backdrop-filter: blur(10px);
+    width: 100%;
+}
+
+/* Mengatur Baris Input */
+.input-row {
+    display: flex;
+    align-items: center;
+    /* Menyejajarkan secara vertikal */
+    margin-bottom: 30px;
+    /* Jarak antar baris (FOR dan MESSAGE) */
+}
+
+/* Menyeimbangkan Label */
+.input-row label {
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+    width: 100px;
+    /* KUNCI: Berikan lebar tetap agar titik dua sejajar */
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+/* Mengatur Titik Dua (Colon) */
+.colon {
+    color: white;
+    font-weight: 800;
+    margin-right: 20px;
+    /* Jarak spasi setelah titik dua sebelum kotak ketik */
+    font-size: 16px;
+}
+
+/* Styling Kotak Input dan Textarea */
+.input-row input,
+.input-row textarea {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 12px 15px;
+    color: white;
+    width: 100%;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Khusus Baris Message agar label tetap di atas */
+.message-row {
+    align-items: flex-start;
+    /* Label MESSAGE mulai dari atas box */
+}
+
+.message-row .colon {
+    margin-top: 10px;
+    /* Menyesuaikan posisi titik dua dengan teks MESSAGE */
+}
+
+.message-row textarea {
+    height: 180px;
+    /* Tinggi kotak pesan */
+    resize: none;
+}
+
+
+.separator {
+    color: white;
+    font-weight: 800;
+    margin-right: 15px;
+}
+
+/* Tombol Send */
+.send-btn {
+    margin-top: 30px;
+    background: white;
+    color: #4A90E2;
+    padding: 12px 60px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.send-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* STYLING POP UP */
+.popup-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    display: none;
+    /* Sembunyi secara default */
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.popup-content {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    animation: popupScale 0.3s ease-out;
+}
+
+.check-icon {
+    width: 60px;
+    height: 60px;
+    background: #4CAF50;
+    color: white;
+    font-size: 40px;
+    line-height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.popup-content h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+@keyframes popupScale {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Container & Header (Sama seperti sebelumnya) */
+.container-aspirasi {
+    text-align: center;
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+}
+
+.header-label {
+    background: white;
+    padding: 10px 40px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+    display: inline-block;
+    color: #4A90E2;
+    font-weight: 800;
+}
+
+.form-container {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    padding: 40px;
+    backdrop-filter: blur(10px);
+}
+
+.back-btn {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
+}
+
+/* Container Baris */
+.input-row {
+    display: flex;
+    margin-bottom: 25px;
+    align-items: center;
+    /* Default untuk input teks biasa */
+}
+
+/* Khusus Baris Message agar label tetap di atas kotak */
+.message-row {
+    align-items: flex-start !important;
+}
+
+/* KUNCI: Membuat Label dan Titik Dua Sejajar Horizontal & Terkunci */
+.label-group {
+    display: flex;
+    align-items: center;
+    min-width: 150px;
+    /* Atur lebar ini agar semua titik dua berbaris lurus */
+    flex-shrink: 0;
+    /* Mencegah label menyusut */
+}
+
+.label-group label {
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+    width: 100px;
+    /* Lebar teks label (FOR / MESSAGE) */
+    margin: 0;
+}
+
+.colon {
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+    margin-right: 20px;
+    /* Jarak antara titik dua dengan kotak input */
+}
+
+/* Penyesuaian posisi Titik Dua khusus pada Message agar pas dengan teks awal textarea */
+.message-row .label-group {
+    margin-top: 12px;
+}
+
+/* Kotak Input & Textarea */
+input,
+textarea {
+    flex-grow: 1;
+    /* Mengisi sisa ruang yang ada */
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 12px 15px;
+    color: white;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+textarea {
+    height: 180px;
+    resize: none;
+}
+
+/* --- Tombol Kembali Kapsul Putih --- */
+.btn-kembali {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: white;
+    color: #164E87;
+    /* Warna biru tulisan */
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.btn-kembali:hover {
+    transform: scale(1.05);
+    background-color: #f0f0f0;
+}
+
+/* --- Form Sejajar Presisi --- */
+.form-container {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    padding: 40px;
+    backdrop-filter: blur(10px);
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    /* Sejajar tengah untuk input biasa */
+    margin-bottom: 20px;
+}
+
+.message-row {
+    align-items: flex-start;
+    /* Label tetap di atas untuk textarea */
+}
+
+/* Kunci Kesejajaran Titik Dua */
+.label-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 150px;
+    /* Lebar area label + titik dua */
+    flex-shrink: 0;
+    margin-right: 25px;
+}
+
+.label-wrapper label {
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.colon {
+    color: white;
+    font-weight: 800;
+}
+
+/* Kotak Input */
+input,
+textarea,
+select {
+    flex: 1;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    /* Border lebih tebal sedikit */
+    color: white;
+    padding: 10px 15px;
+    /* Padding lebih enak dilihat */
+    outline: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-bottom: 2px solid #fff;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+}
+
+/* Custom Select Styling */
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23FFFFFF%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px top 50%;
+    background-size: 12px auto;
+    padding-right: 40px;
+    /* Space for arrow */
+}
+
+/* Styling Dropdown Options */
+/* Styling Dropdown Options */
+option {
+    background-color: white;
+    color: #333;
+    /* Dark text for readability */
+    padding: 12px;
+    font-weight: 500;
+}
+
+option:checked {
+    background-color: #4A90E2;
+    color: white;
+    font-weight: 700;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}

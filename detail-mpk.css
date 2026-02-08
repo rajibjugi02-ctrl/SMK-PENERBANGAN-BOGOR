@@ -1,0 +1,74 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body {
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+    min-height: 100vh;
+    display: flex; justify-content: center; align-items: center; padding: 20px;
+}
+
+.container { width: 100%; max-width: 1000px; position: relative; }
+
+.btn-back {
+    position: absolute; top: -50px; left: 0;
+    background: white; padding: 10px 20px; border-radius: 20px;
+    text-decoration: none; color: #164E87; font-weight: 600; font-size: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s;
+}
+
+.card {
+    background: white; border-radius: 30px; display: flex;
+    overflow: hidden; box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.left-section {
+    background-color: #A2D2FF; width: 38%;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    padding: 40px; border-right: 5px solid #164E87;
+}
+
+.photo-container {
+    width: 220px; height: 280px; background: rgba(255,255,255,0.5);
+    border-radius: 20px; overflow: hidden; margin-bottom: 25px;
+    border: 3px solid white;
+}
+
+.photo-container img { width: 100%; height: 100%; object-fit: cover; }
+
+.label-name {
+    background: white; border: 2px solid #164E87; color: #164E87;
+    padding: 10px 25px; border-radius: 12px; font-weight: 800; text-align: center;
+}
+
+.right-section { width: 62%; padding: 50px; text-align: center; display: flex; flex-direction: column; }
+
+.main-title { color: #164E87; font-size: 28px; font-weight: 800; margin-bottom: 5px; }
+
+.tagline { color: #555; font-size: 14px; margin-bottom: 30px; font-style: italic; }
+
+/* Grid untuk Visi Misi */
+.grid-container { display: flex; gap: 20px; text-align: left; margin-bottom: 30px; }
+.box { flex: 1; }
+.box h2 { 
+    color: #164E87; font-size: 18px; border-top: 3px solid #164E87; 
+    padding-top: 10px; margin-bottom: 15px; text-align: center;
+}
+
+/* List Style */
+ul { list-style: none; }
+ul li { font-size: 13px; color: #333; margin-bottom: 8px; padding-left: 15px; position: relative; }
+ul li::before { content: "•"; color: #164E87; position: absolute; left: 0; font-weight: bold; }
+
+.divider { width: 2px; background: #164E87; opacity: 0.3; }
+
+.btn-action {
+    background: #164E87; color: white; border: none; padding: 15px;
+    border-radius: 50px; font-weight: 700; cursor: pointer; transition: 0.3s;
+    margin-top: auto;
+}
+
+.btn-action:hover { background: #0984e3; transform: scale(1.02); }
+
+@media (max-width: 768px) {
+    .card { flex-direction: column; }
+    .left-section, .right-section { width: 100%; border: none; }
+}

@@ -1,0 +1,295 @@
+/* --- GLOBAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #4AA3F0;
+    color: white;
+    padding-top: 70px;
+    overflow-x: hidden;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    background-color: #164E87;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-logo-img {
+    height: 45px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #A3D8F4;
+}
+
+/* --- DROPDOWN --- */
+.dropdown {
+    position: relative;
+    display: inline-block;
+    margin-left: 20px;
+    padding-bottom: 20px;
+    margin-bottom: -20px;
+}
+
+.dropbtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.hamburger-icon {
+    width: 25px;
+    height: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.hamburger-icon span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: #164E87;
+    min-width: 140px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    z-index: 1000;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    height: 25px;
+    display: block;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.dropdown-content a:hover {
+    background-color: #4AA3F0;
+    padding-left: 25px;
+}
+
+/* --- CONTAINER --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- STRUKTUR ORGANISASI --- */
+.struktur-organisasi {
+    padding: 100px 0;
+    text-align: center;
+    background-color: #4AA3F0;
+}
+
+.title-section {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: white;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.subtitle-section {
+    color: white;
+    margin-bottom: 50px;
+    opacity: 0.9;
+}
+
+.tree {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+}
+
+.tree-row {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+/* --- CARD MEMBER --- */
+.card-member {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+}
+
+.photo-wrapper {
+    width: 190px;
+    height: 250px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.photo-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.name-tag {
+    margin-top: -20px;
+    background: white;
+    color: #164E87;
+    padding: 10px 25px;
+    border-radius: 15px;
+    font-weight: 800;
+    border: 2px solid #164E87;
+    z-index: 5;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-member:hover {
+    transform: translateY(-15px);
+}
+
+.card-member:hover .photo-wrapper {
+    box-shadow: 0 20px 45px rgba(22, 78, 135, 0.3);
+    border: 2px solid white;
+}
+
+.card-member:hover .name-tag {
+    background: #164E87;
+    color: white;
+}
+
+/* --- TENTANG PKS BOX --- */
+.about-pks-box,
+.about-mpk-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    padding: 40px;
+    text-align: center;
+    max-width: 850px;
+    margin: 50px auto;
+}
+
+.about-pks-box h3,
+.about-mpk-box h3 {
+    font-size: 1.8rem;
+    color: #164E87;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.about-pks-p,
+.about-mpk-box p {
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .tree-row {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .photo-wrapper {
+        width: 150px;
+        height: 200px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .title-section {
+        font-size: 1.8rem;
+    }
+
+    .about-pks-box,
+    .about-mpk-box {
+        padding: 25px;
+    }
+}

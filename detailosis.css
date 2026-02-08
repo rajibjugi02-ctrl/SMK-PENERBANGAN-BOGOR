@@ -1,0 +1,749 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #d1e1f0 0%, #2c5e8b 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.btn-kembali {
+    display: block;
+    text-align: left;
+    color: #4b2c7c;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card-osis {
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    padding: 40px;
+    border-radius: 15px;
+    gap: 30px;
+    align-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Bagian Foto */
+.profile-section {
+    flex: 1;
+}
+
+.photo-wrapper img {
+    width: 200px; /* Sesuaikan ukuran */
+    height: auto;
+    border-radius: 10px;
+}
+
+.name-tag {
+    background: white;
+    padding: 10px 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Bagian Teks */
+.content-section {
+    flex: 2;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    border: 2px solid #555;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+
+p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* Tombol Bawah */
+.btn-aspirasi {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+    .card-osis {
+        flex-direction: column;
+    }
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Hilangkan Navigasi Atas */
+.top-nav-clean {
+    padding: 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Tombol Kembali Kapsul Putih */
+.btn-kembali-kapsul {
+    background: white;
+    color: #164E87;
+    padding: 10px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-size: 14px;
+}
+
+/* Layout Utama */
+.main-content-detail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    height: 100vh;
+    padding: 0 10%;
+}
+
+/* Foto & Name Tag */
+.photo-container {
+    text-align: center;
+}
+
+.photo-container img {
+    width: 280px; /* Sesuaikan ukuran foto */
+    border-radius: 20px;
+}
+
+.name-tag {
+    background: white;
+    padding: 10px 20px;
+    font-weight: 800;
+    color: #333;
+    border: 2px solid #000;
+    margin-top: -20px;
+    position: relative;
+    display: inline-block;
+}
+
+/* BOX VISI MISI (Desain Foto Kanan) */
+.visi-misi-box {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(0, 0, 0, 0.5);
+    border-radius: 25px;
+    width: 600px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+}
+
+.box-header {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 2px solid rgba(0,0,0,0.1);
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.header-item h3 {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.box-body {
+    display: flex;
+    gap: 30px;
+}
+
+.visi-text, .misi-text {
+    flex: 1;
+    font-size: 13px;
+    line-height: 1.6;
+    font-weight: 600;
+}
+
+.misi-text ul {
+    padding-left: 15px;
+}
+
+/* Tombol Aspirasi Bawah */
+.btn-aspirasi-footer {
+    display: block;
+    margin-top: 20px;
+    background: rgba(22, 78, 135, 0.5);
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+/* Container Foto */
+.photo-container {
+    position: relative; /* Kunci untuk posisi name-tag */
+    display: inline-block;
+    text-align: center;
+}
+
+.photo-container img {
+    width: 280px; 
+    border-radius: 20px;
+    display: block;
+}
+
+/* Container untuk centering Name Tag */
+.name-tag-container {
+    position: absolute;
+    bottom: 10px; /* Menaruh tag sedikit keluar dari bawah foto */
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center; /* Membuatnya tepat di tengah horizontal */
+}
+
+/* Desain Name Tag Baru */
+.name-tag {
+    background: white;
+    color: #164E87; /* Warna biru senada dengan tema */
+    padding: 8px 30px;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: 1px;
+    
+    /* Corner Radius Melengkung */
+    border-radius: 34px; 
+    
+    /* Border Tebal Minimalis */
+    border: 3px solid #164E87;
+    
+    /* Shadow agar terlihat timbul (Efek Elegan) */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    
+    white-space: nowrap; /* Agar teks tidak tertekuk ke bawah */
+}
+/* --- CSS KHUSUS HALAMAN OSIS --- */
+
+.structure-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 50px;
+}
+
+.row-center {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+}
+
+.gap-medium { gap: 150px; } /* Jarak Wakil - Sekretaris */
+.gap-wide { gap: 300px; }   /* Jarak Bendahara (Lebih lebar agar bentuk V) */
+
+/* Kartu Anggota (Kecil di Halaman Struktur) */
+.member-card {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.member-card:hover {
+    transform: scale(1.1);
+}
+
+.member-card img {
+    height: 180px; /* Tinggi orangnya */
+    filter: drop-shadow(0 10px 10px rgba(0,0,0,0.3));
+}
+
+.member-label {
+    background: white;
+    color: #000;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: -10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    z-index: 2;
+    text-transform: uppercase;
+    border: 1px solid #ccc;
+}
+
+/* Kotak Tentang OSIS (Bawah) */
+.about-osis-box {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    color: #333;
+}
+
+/* --- CSS HALAMAN DETAIL (VISI MISI) --- */
+
+.detail-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.btn-back {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.detail-card {
+    background: white;
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    min-height: 400px;
+}
+
+.detail-image-section {
+    background: linear-gradient(180deg, #A3D8F4 0%, #4AA3F0 100%);
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    border-right: 5px solid #164E87; /* Garis pembatas biru tua */
+}
+
+.detail-image-section img {
+    width: 100%;
+    max-width: 250px;
+    filter: drop-shadow(0 10px 10px rgba(0,0,0,0.2));
+}
+
+.role-badge {
+    background: white;
+    padding: 10px 30px;
+    font-weight: 800;
+    font-size: 1.2rem;
+    color: #000;
+    margin-top: 10px;
+    border: 2px solid #000;
+    text-transform: uppercase;
+}
+
+.detail-text-section {
+    width: 60%;
+    padding: 40px;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.detail-text-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    border-bottom: 3px solid #4AA3F0;
+    display: inline-block;
+}
+
+.visi-box { margin-bottom: 30px; }
+
+.misi-box ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.misi-box li { margin-bottom: 8px; }
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+    .gap-medium, .gap-wide { gap: 20px; }
+    .row-center { flex-wrap: wrap; }
+    
+    .detail-card { flex-direction: column; }
+    .detail-image-section, .detail-text-section { width: 100%; }
+}
+/* Import font agar sama dengan desain */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body.bg-detail {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #B5D8F7 0%, #2D5B8B 100%);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.back-link {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Card Utama */
+.main-card {
+    background: white;
+    width: 900px;
+    height: 500px;
+    border-radius: 30px;
+    display: flex;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    overflow: visible; /* Agar label jabatan bisa keluar sedikit */
+}
+
+/* Sisi Kiri (Foto) */
+.left-section {
+    flex: 1;
+    background: #A3D2F7; /* Warna biru muda di sisi kiri */
+    border-radius: 30px 0 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 4px solid #164E87; /* Garis pemisah biru tua */
+}
+
+.photo-container {
+    position: relative;
+    text-align: center;
+}
+
+.photo-container img {
+    width: 220px;
+    border-radius: 15px;
+}
+
+.label-jabatan {
+    background: white;
+    color: black;
+    padding: 10px 30px;
+    font-weight: 800;
+    border: 2px solid black;
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    width: 80%;
+}
+
+/* Sisi Kanan (Visi Misi) */
+.right-section {
+    flex: 1.5;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    text-align: center;
+}
+
+.info-column h3 {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #164E87;
+    border-bottom: 2px solid #164E87;
+    display: inline-block;
+    padding: 0 10px;
+}
+
+.info-column div {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #333;
+    text-align: left;
+}
+
+/* Tombol Aspirasi Pill-Shape */
+.btn-floating-aspirasi {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4AA3F0;
+    color: white;
+    padding: 12px 60px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 5px 15px rgba(74, 163, 240, 0.4);
+    transition: 0.3s;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.btn-floating-aspirasi:hover {
+    background: #164E87;
+    transform: translateX(-50%) translateY(-3px);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body.bg-page {
+    background: linear-gradient(180deg, #B5D8F7 0%, #2D5B8B 100%);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Tombol Kembali di Kiri Atas */
+.top-navigation {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+.btn-back-kapsul {
+    background: white;
+    color: #164E87;
+    padding: 12px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+/* Layout Card Utama */
+.main-card-container {
+    background: white;
+    width: 950px;
+    height: 550px;
+    border-radius: 30px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* Sisi Kiri (Biru) */
+.left-panel {
+    flex: 1;
+    background: linear-gradient(180deg, #A3D2F7 0%, #76B6E8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 4px solid #164E87;
+}
+
+.profile-group {
+    text-align: center;
+}
+
+.profile-group img {
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.name-box {
+    background: white;
+    color: black;
+    padding: 10px 30px;
+    font-weight: 800;
+    border: 3px solid black; /* Box tegas seperti di gambar */
+    font-size: 1.1rem;
+    white-space: nowrap;
+}
+
+/* Sisi Kanan (Putih) */
+.right-panel {
+    flex: 1.8;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+.content-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.content-header h2 {
+    color: #164E87;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.content-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.grid-col {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.border-right {
+    border-right: 1px solid #ddd;
+}
+
+.grid-col h3 {
+    text-align: center;
+    color: #164E87;
+    font-weight: 900;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #164E87;
+    display: block;
+}
+
+.grid-col ul {
+    font-size: 13px;
+    padding-left: 15px;
+}
+
+/* Tombol Aspirasi Biru */
+.action-footer {
+    margin-top: auto;
+    text-align: center;
+}
+
+.btn-aspirasi-pill {
+    background: #6CB4EE;
+    color: white;
+    padding: 12px 50px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 800;
+    display: inline-block;
+    box-shadow: 0 4px 10px rgba(108, 180, 238, 0.4);
+    transition: 0.3s;
+}
+
+.btn-aspirasi-pill:hover {
+    background: #164E87;
+    transform: scale(1.05);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+body.bg-page {
+    background: linear-gradient(180deg, #B5D8F7 0%, #2D5B8B 100%);
+    height: 100vh; display: flex; align-items: center; justify-content: center;
+}
+
+.top-navigation { position: absolute; top: 30px; left: 30px; }
+.btn-back-kapsul {
+    background: white; color: #164E87; padding: 12px 25px; border-radius: 50px;
+    text-decoration: none; font-weight: 700; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.main-card-container {
+    background: white; width: 950px; min-height: 520px; border-radius: 30px;
+    display: flex; overflow: hidden; box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+}
+
+/* Panel Kiri */
+.left-panel {
+    flex: 1; background: #A3D2F7; display: flex; align-items: center;
+    justify-content: center; border-right: 5px solid #164E87;
+}
+
+.photo-frame img { width: 220px; filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2)); }
+
+.name-box {
+    background: white; color: black; padding: 10px 30px; margin-top: 20px;
+    font-weight: 800; border: 3px solid black; text-align: center;
+}
+
+/* Panel Kanan */
+.right-panel { flex: 1.8; padding: 40px; display: flex; flex-direction: column; }
+
+.content-header h2 { color: #164E87; font-weight: 900; text-align: center; margin-bottom: 15px; }
+.content-header p { text-align: center; font-size: 14px; color: #444; margin-bottom: 25px; }
+
+.content-grid { display: flex; justify-content: space-between; }
+.grid-col { flex: 1; padding: 0 20px; }
+.border-right { border-right: 2px solid #164E87; }
+
+.grid-col h3 { text-align: center; color: #164E87; font-weight: 900; margin-bottom: 15px; border-bottom: 2px solid #164E87; }
+.grid-col ul, .tugas-full-width ul { font-size: 13px; color: #333; padding-left: 20px; }
+
+.btn-aspirasi-pill {
+    background: #6CB4EE; color: white; padding: 12px 60px; border-radius: 50px;
+    text-decoration: none; font-weight: 800; display: inline-block; margin-top: auto; align-self: center;
+}
+.name-box {
+    background: white;
+    color: #164E87; /* Menyesuaikan warna teks biru tua sesuai desain */
+    padding: 10px 30px;
+    font-weight: 800;
+    
+    /* Garis pinggir biru tua */
+    border: 3px solid #164E87; 
+    
+    /* Mengatur kelengkungan sudut agar tidak kotak banget */
+    border-radius: 15px; 
+    
+    display: inline-block;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Opsional: bayangan halus */
+}
